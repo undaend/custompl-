@@ -1,0 +1,12 @@
+name: VeyndralAbilities
+version: 1.0.0
+main: me.veyndral.abilities.VeyndralAbilities
+api-version: '1.21'
+author: Veyndral
+commands:
+  relic:
+    description: Opens your relic menu
+    usage: /relic
+permissions:
+  veyndral.admin:
+    default: op
